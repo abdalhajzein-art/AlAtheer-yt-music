@@ -245,7 +245,7 @@ public class UpdaterManager {
         later.setBackgroundResource(R.drawable.bg_chip_modern);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0,
                 dp(activity, 44), 1f);
-        lp.marginEnd = dp(activity, 8);
+        lp.setMarginEnd(dp(activity, 8));
         later.setLayoutParams(lp);
         later.setOnClickListener(v -> {
             prefs.edit().putLong("snooze_until", System.currentTimeMillis() + SNOOZE_MS).apply();
