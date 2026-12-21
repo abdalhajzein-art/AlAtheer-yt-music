@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- 🌌 AL ATHEER — ETHEREAL THEME                            -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+
+    <style name="Theme.App" parent="Theme.AppCompat.NoActionBar">
+
+        <!-- ألوان الهوية -->
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryDark">@color/background</item>
+        <item name="colorAccent">@color/accent</item>
+
+        <!-- ✨ توحيد عناصر التحكم مع الهوية (Seekbar/Switch/EditText/Ripple) -->
+        <item name="colorControlActivated">@color/accent</item>
+        <item name="colorControlNormal">@color/text_hint</item>
+        <item name="colorControlHighlight">@color/ripple_light</item>
+
+        <!-- الخلفيات -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorBackground">@color/background</item>
+
+        <!-- أشرطة النظام -->
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+
+        <!-- النصوص -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+
+        <!-- ✨ الفواصل بلون الهوية -->
+        <item name="android:divider">@color/divider</item>
+        <item name="android:listDivider">@color/divider</item>
+
+        <!-- تأثيرات النافذة -->
+        <item name="android:windowContentTransitions">true</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Activity</item>
+
+        <!-- الحوارات (النسختين: نظام + AppCompat) -->
+        <item name="android:alertDialogTheme">@style/Theme.App.Dialog</item>
+        <item name="alertDialogTheme">@style/Theme.App.Dialog</item>
+    </style>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- حوارات مخصصة (للـ Sidebar Menu)          -->
+    <!-- ═══════════════════════════════════════ -->
+    <style name="Theme.App.Dialog" parent="Theme.AppCompat.Dialog">
+        <item name="colorAccent">@color/accent</item>
+        <item name="colorControlActivated">@color/accent</item>
+        <item name="android:windowBackground">@color/surface_elevated</item>
+        <item name="android:backgroundDimAmount">0.6</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+</resources>

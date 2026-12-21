@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_menu_background"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    android:elevation="16dp">
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- Header (اختياري - يُخفى ديناميكياً)                     -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <TextView
+        android:id="@+id/menuHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Al Atheer"
+        android:textColor="@color/text_primary"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.02"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="16dp"
+        android:visibility="gone"
+        android:fontFamily="sans-serif-medium" />
+
+    <!-- Divider تحت الهيدر -->
+    <View
+        android:id="@+id/headerDivider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/accent_transparent_20"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="4dp"
+        android:visibility="gone"/>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- حاوية العناصر                                          -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <LinearLayout
+        android:id="@+id/menuContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"/>
+
+</LinearLayout>

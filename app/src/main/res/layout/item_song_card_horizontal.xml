@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/songCardContainer"
+    android:layout_width="134dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginEnd="10dp"
+    android:background="@drawable/ripple_card_rounded"
+    android:paddingBottom="8dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <FrameLayout
+        android:layout_width="134dp"
+        android:layout_height="134dp"
+        android:background="@drawable/bg_thumb_horizontal"
+        android:clipToOutline="true"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/songThumb"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/cd_song_image"
+            tools:src="@android:drawable/ic_menu_gallery" />
+
+        <!-- Playing Equalizer Badge -->
+        <LinearLayout
+            android:id="@+id/playingIndicator"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_playing_badge"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <View
+                android:id="@+id/bar1"
+                android:layout_width="3dp"
+                android:layout_height="12dp"
+                android:layout_marginEnd="2.5dp"
+                android:background="@color/accent2" />
+            <View
+                android:id="@+id/bar2"
+                android:layout_width="3dp"
+                android:layout_height="17dp"
+                android:layout_marginEnd="2.5dp"
+                android:background="@color/accent2" />
+            <View
+                android:id="@+id/bar3"
+                android:layout_width="3dp"
+                android:layout_height="10dp"
+                android:background="@color/accent2" />
+        </LinearLayout>
+
+        <!-- High-contrast Option Button -->
+        <ImageButton
+            android:id="@+id/songOptionBtn"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_overlay_circle"
+            android:padding="7dp"
+            android:src="@drawable/ic_more_vertical"
+            android:contentDescription="@string/cd_song_options" />
+
+        <!-- Download Progress Pill -->
+        <LinearLayout
+            android:id="@+id/downloadProgressContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:layout_margin="6dp"
+            android:paddingHorizontal="7dp"
+            android:paddingVertical="3dp"
+            android:background="@drawable/bg_playing_badge"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ProgressBar
+                android:id="@+id/downloadProgressBar"
+                style="?android:attr/progressBarStyleSmall"
+                android:layout_width="11dp"
+                android:layout_height="11dp"
+                android:indeterminateTint="@color/accent2" />
+
+            <TextView
+                android:id="@+id/downloadProgressTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:textColor="@color/text_primary"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                tools:text="45%" />
+        </LinearLayout>
+
+        <!-- Crisp Downloaded Check Badge -->
+        <ImageView
+            android:id="@+id/downloadedBadge"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="top|start"
+            android:layout_margin="6dp"
+            android:src="@drawable/ic_check_circle"
+            android:visibility="gone"
+            android:contentDescription="@string/cd_downloaded"
+            tools:visibility="visible" />
+
+        <!-- Rounded Live Badge Pill -->
+        <LinearLayout
+            android:id="@+id/liveBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom|start"
+            android:layout_margin="6dp"
+            android:paddingHorizontal="7dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_live_badge"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <View
+                android:layout_width="5dp"
+                android:layout_height="5dp"
+                android:background="@drawable/bg_live_dot" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="مباشر"
+                android:textColor="@android:color/white"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/songTitleTxt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:paddingHorizontal="6dp"
+        android:textColor="@color/text_primary"
+        android:textSize="13.5sp"
+        android:textStyle="bold"
+        android:maxLines="1"
+        android:ellipsize="end"
+        tools:text="عنوان الأغنية" />
+
+    <TextView
+        android:id="@+id/songArtistTxt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:paddingHorizontal="6dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="11.5sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        tools:text="اسم الفنان" />
+</LinearLayout>

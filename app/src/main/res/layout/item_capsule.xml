@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/capsuleContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="38dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="15dp"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/bg_capsule"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/capsuleIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="13sp"
+        android:includeFontPadding="false"
+        tools:text="🔥" />
+
+    <TextView
+        android:id="@+id/capsuleTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:textColor="@color/capsule_text"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:includeFontPadding="false"
+        android:singleLine="true"
+        android:maxLines="1"
+        tools:text="الرائج" />
+</LinearLayout>

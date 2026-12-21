@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- 🌌 AL ATHEER — ETHEREAL IDENTITY                         -->
+    <!-- الهوية البصرية: طبقات السماء (بنفسجي + سماوي)            -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- الألوان الأساسية -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="primary">#F5F5F7</color>
+    <color name="primary_dim">#8B8B9E</color>
+    <color name="on_primary">#0A0A0F</color>
+    <color name="ic_launcher_background">#0A0A0F</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- ✨ Accent — الأثير السماوي (بنفسجي + سماوي) -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="accent">#6C63FF</color>                       <!-- بنفسجي أساسي -->
+    <color name="accent_light">#8B84FF</color>                 <!-- بنفسجي فاتح -->
+    <color name="accent_bright">#A29BFF</color>                <!-- بنفسجي مشرق -->
+    <color name="accent_dim">#4A42D9</color>                   <!-- بنفسجي داكن -->
+    <color name="accent_dark">#2E2A8A</color>                  <!-- بنفسجي عميق -->
+
+    <!-- السماوي (التمييز الثاني) -->
+    <color name="accent2">#00D9FF</color>                      <!-- سماوي أساسي -->
+    <color name="accent2_light">#5EE7FF</color>                <!-- سماوي فاتح -->
+    <color name="accent2_dim">#00A8CC</color>                  <!-- سماوي داكن -->
+
+    <!-- الشفافيات -->
+    <color name="accent_transparent_5">#0D6C63FF</color>
+    <color name="accent_transparent_10">#1A6C63FF</color>
+    <color name="accent_transparent_20">#336C63FF</color>
+    <color name="accent_transparent_30">#4D6C63FF</color>
+    <color name="accent_transparent_50">#806C63FF</color>
+
+    <color name="accent2_transparent_10">#1A00D9FF</color>
+    <color name="accent2_transparent_20">#3300D9FF</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🌑 الخلفيات والأسطح -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="background">#0A0A0F</color>                   <!-- أسود مزرق -->
+    <color name="surface">#13131A</color>                      <!-- سطح ثانوي -->
+    <color name="surface_elevated">#1A1A2E</color>             <!-- سطح مرتفع -->
+    <color name="card">#13131A</color>
+    <color name="card_pressed">#1F1F33</color>
+    <color name="player_bg">#0F0F18</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 📝 النصوص -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="text_primary">#F5F5F7</color>
+    <color name="text_secondary">#8B8B9E</color>
+    <color name="text_hint">#5A5A6E</color>
+    <color name="text_disabled">#3A3A4A</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎭 الحدود والفواصل -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="divider">#18182A</color>
+    <color name="border">#1F1F2E</color>
+    <color name="border_light">#2A2A3E</color>
+    <color name="border_accent">#6C63FF</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- ✨ تدرجات رمادية -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="gray_light">#4A4A5E</color>
+    <color name="gray_medium">#2A2A3E</color>
+    <color name="gray_dark">#13131A</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 الشفافيات وتأثيرات التفاعل -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="transparent">#00000000</color>
+    <color name="ripple_light">#26FFFFFF</color>
+    <color name="ripple_accent">#336C63FF</color>
+    <color name="ripple_accent2">#3300D9FF</color>
+    <color name="glass_white">#1AFFFFFF</color>
+    <color name="glass_dark">#33000000</color>
+    <color name="overlay">#80000000</color>
+    <color name="overlay_soft">#40000000</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- ⏳ Skeleton Loading -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="shimmer_base">#13131A</color>
+    <color name="shimmer_highlight">#1F1F33</color>
+    <color name="skeleton_bg">#13131A</color>
+    <color name="skeleton_highlight">#1F1F33</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 Capsules (كبسولات) -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="capsule_bg">#13131A</color>
+    <color name="capsule_bg_pressed">#1F1F33</color>
+    <color name="capsule_bg_selected">#6C63FF</color>           <!-- بنفسجي عند الاختيار -->
+    <color name="capsule_text">#8B8B9E</color>
+    <color name="capsule_text_selected">#F5F5F7</color>
+    <color name="capsule_border">#1F1F2E</color>
+    <color name="capsule_border_selected">#6C63FF</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 Bottom Navigation -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="bottom_nav_bg">#0A0A0F</color>
+    <color name="bottom_nav_icon">#5A5A6E</color>
+    <color name="bottom_nav_icon_active">#6C63FF</color>
+    <color name="bottom_nav_label">#5A5A6E</color>
+    <color name="bottom_nav_label_active">#6C63FF</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 التدرجات (Gradients) -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="gradient_top">#1A1A2E</color>
+    <color name="gradient_bottom">#0A0A0F</color>
+    <color name="gradient_card_top">#1F1F33</color>
+    <color name="gradient_card_bottom">#0F0F18</color>
+
+    <!-- تدرج الأثير (بنفسجي → سماوي) -->
+    <color name="gradient_ethereal_start">#6C63FF</color>
+    <color name="gradient_ethereal_mid">#8B84FF</color>
+    <color name="gradient_ethereal_end">#00D9FF</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 Shadow -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="shadow_soft">#40000000</color>
+    <color name="shadow_medium">#66000000</color>
+    <color name="shadow_strong">#99000000</color>
+    <color name="shadow_accent">#406C63FF</color>               <!-- ظل بنفسجي -->
+    <color name="shadow_accent2">#4000D9FF</color>              <!-- ظل سماوي -->
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 الحالات -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="error">#FF4D6D</color>
+    <color name="success">#4CD964</color>
+    <color name="warning">#FFB020</color>
+    <color name="info">#5AC8FA</color>
+    <color name="live_red">#FF3B30</color>                      <!-- ⭐ اللون المضاف للبث المباشر -->
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 المشغل -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="player_playing">#F5F5F7</color>
+    <color name="player_paused">#8B8B9E</color>
+    <color name="player_progress">#6C63FF</color>               <!-- بنفسجي -->
+    <color name="player_progress_bg">#2A2A3E</color>
+    <color name="player_thumb">#6C63FF</color>
+    <color name="player_glow">#4000D9FF</color>                 <!-- توهج سماوي -->
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 الأقسام -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="section_trending">#FF6B35</color>
+    <color name="section_recent">#8B8B9E</color>
+    <color name="section_suggestions">#00D9FF</color>
+    <color name="section_downloads">#4CD964</color>
+    <color name="section_favorites">#FF4D6D</color>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎯 ألوان إضافية للتوافق -->
+    <!-- ═══════════════════════════════════════ -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="white_transparent_10">#1AFFFFFF</color>
+    <color name="white_transparent_20">#33FFFFFF</color>
+    <color name="white_transparent_30">#4DFFFFFF</color>
+
+    <!-- للتوافق مع الكود القديم (إذا كان يستخدم Gold) -->
+    <color name="gold">#D4AF37</color>
+    <color name="gold_light">#F4E4B8</color>
+
+</resources>

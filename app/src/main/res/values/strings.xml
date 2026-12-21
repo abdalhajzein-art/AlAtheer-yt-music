@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ═══════════════════════════════════════ -->
+    <!-- التطبيق -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="app_name">Al Atheer</string>
+    <string name="app_tagline">استمع بلا حدود</string>
+    <string name="hello_world">Hello World!</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- البحث -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="search_hint">ابحث عن أغنية، فنان، أو ألبوم...</string>
+    <string name="search_button">بحث</string>
+    <string name="searching">جاري البحث في يوتيوب...</string>
+    <string name="no_results">لا توجد نتائج</string>
+    <string name="error_network">تحقق من اتصالك بالإنترنت</string>
+    <string name="error_generic">حدث خطأ، حاول مرة أخرى</string>
+    <string name="error_youtube">تعذر الوصول إلى يوتيوب</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🆕 Capsules (YouTube Music) -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="capsule_trending">الرائج</string>
+    <string name="capsule_radio">راديو</string>
+    <string name="capsule_charts">تصنيفات</string>
+    <string name="capsule_moods">مزاج</string>
+    <string name="capsule_party">حفلات</string>
+    <string name="capsule_new">جديد</string>
+    <string name="capsule_relax">استرخاء</string>
+    <string name="capsule_workout">رياضة</string>
+    <string name="capsule_focus">تركيز</string>
+    <string name="capsule_sleep">نوم</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🆕 Sections -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="section_recently_played">مستمع إليها مؤخراً</string>
+    <string name="section_trending">الأغاني الرائجة</string>
+    <string name="section_suggestions">مختار لك</string>
+    <string name="section_suggested">المقترحات</string>
+    <string name="section_quick_picks">اختيارات سريعة</string>
+    <string name="section_made_for_you">مصنوع لك</string>
+    <string name="section_related">مشابه لما تسمعه</string>
+    <string name="section_see_all">عرض الكل</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🆕 Sidebar Menu -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="menu_header">Al Atheer الأثيــر</string>
+    <string name="menu_queue">قائمة الانتظار</string>
+    <string name="menu_favorites">الأغاني المفضلة</string>
+    <string name="menu_history">سجل الاستماع</string>
+    <string name="menu_downloads">التنزيلات (أوفلاين)</string>
+    <string name="menu_clear_history">مسح السجل</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🆕 Bottom Navigation -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="nav_downloads">التنزيلات</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎵 Player -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="player_playing">قيد التشغيل</string>
+    <string name="player_paused">متوقف</string>
+    <string name="player_play">تشغيل</string>
+    <string name="player_pause">إيقاف</string>
+    <string name="player_next">التالي</string>
+    <string name="player_prev">السابق</string>
+    <string name="player_close">إغلاق المشغل</string>
+    <string name="player_collapse">طي المشغل</string>
+    <string name="player_expand">توسيع المشغل</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎵 Actions -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="action_play_now">تشغيل الآن</string>
+    <string name="action_add_to_queue">إضافة إلى قائمة الانتظار</string>
+    <string name="action_add_favorite">إضافة للمفضلة</string>
+    <string name="action_remove_favorite">إزالة من المفضلة</string>
+    <string name="action_download">تنزيل الأغنية</string>
+    <string name="action_cancel_download">إلغاء التنزيل</string>
+    <string name="action_delete_download">حذف من التنزيلات</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_delete">حذف</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎵 Messages -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="msg_added_to_queue">تمت الإضافة لقائمة الانتظار 📥</string>
+    <string name="msg_added_to_favorites">تمت الإضافة للمفضلة ❤️</string>
+    <string name="msg_removed_from_favorites">تم الحذف من المفضلة</string>
+    <string name="msg_download_started">جاري تنزيل الأغنية... ⬇️</string>
+    <string name="msg_download_success">تم تنزيل الأغنية بنجاح! 🎉</string>
+    <string name="msg_download_cancelled">تم إلغاء التنزيل ❌</string>
+    <string name="msg_download_failed">فشل التنزيل</string>
+    <string name="msg_player_closed">تم إغلاق المشغل</string>
+    <string name="msg_history_cleared">تم مسح سجل الاستماع</string>
+    <string name="msg_removed_from_queue">تمت الإزالة من قائمة الانتظار 🗑️</string>
+    <string name="msg_removed_from_downloads">تم حذف الأغنية من التنزيلات 🗑️</string>
+    <string name="msg_removed_from_history">تمت الإزالة من السجل 🗑️</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎵 Empty States -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="empty_queue">قائمة الانتظار فارغة حالياً 🎵</string>
+    <string name="empty_favorites">لا توجد أغاني في المفضلة بعد ❤️</string>
+    <string name="empty_history">سجل الاستماع فارغ 🕒</string>
+    <string name="empty_downloads">لا توجد أغاني محملة بعد ⬇️</string>
+    <string name="empty_results">لا توجد نتائج</string>
+    <string name="empty_offline">لا توجد نتائج (قد تكون أوفلاين)</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🎵 Counts -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="count_queue">قائمة الانتظار (%1$d)</string>
+    <string name="count_favorites">الأغاني المفضلة (%1$d)</string>
+    <string name="count_history">سجل الاستماع (%1$d)</string>
+    <string name="count_downloads">الأغاني المحملة (%1$d)</string>
+    <string name="count_results">النتائج من يوتيوب: %1$d</string>
+    <string name="count_loading_more">جاري تحميل المزيد... ⏳</string>
+    <string name="count_end">النتائج: %1$d (النهاية)</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🆕 Errors -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="error_extract_audio">فشل استخراج الصوت من يوتيوب</string>
+    <string name="error_play">تعذر تشغيل الأغنية</string>
+    <string name="error_no_similar">لا توجد أغاني مشابهة</string>
+    <string name="error_radio">تعذر جلب راديو الأغنية</string>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- 🆕 Content Descriptions (Accessibility) -->
+    <!-- ═══════════════════════════════════════ -->
+    <string name="cd_song_image">صورة الأغنية</string>
+    <string name="cd_song_options">خيارات الأغنية</string>
+    <string name="cd_play_pause">تشغيل/إيقاف</string>
+    <string name="cd_next">التالي</string>
+    <string name="cd_prev">السابق</string>
+    <string name="cd_menu">القائمة</string>
+    <string name="cd_clear_history">مسح السجل</string>
+    <string name="cd_playing">قيد التشغيل</string>
+    <string name="cd_downloaded">تم التنزيل</string>
+    <string name="cd_downloading">جاري التنزيل</string>
+    <string name="cd_favorite">المفضلة</string>
+    <string name="cd_download">تنزيل</string>
+    <string name="cd_collapse">طي</string>
+    <string name="cd_close">إغلاق</string>
+
+</resources>

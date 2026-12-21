@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer gradient orbital ring -->
+    <path
+        android:pathData="M54,23A31,31 0 1,1 53.99,23Z"
+        android:strokeWidth="1.9"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="23"
+                android:startY="23"
+                android:endX="85"
+                android:endY="85"
+                android:startColor="#8B80FF"
+                android:endColor="#00E0FF" />
+        </aapt:attr>
+    </path>
+    <!-- Inner subtle ring -->
+    <path
+        android:pathData="M54,28.5A25.5,25.5 0 1,1 53.99,28.5Z"
+        android:strokeWidth="0.6"
+        android:strokeColor="#28FFFFFF"
+        android:fillColor="#00000000" />
+    <!-- Left short acoustic bar -->
+    <path
+        android:pathData="M35.5,46C35.5,44.62 36.62,43.5 38,43.5C39.38,43.5 40.5,44.62 40.5,46V62C40.5,63.38 39.38,64.5 38,64.5C36.62,64.5 35.5,63.38 35.5,62V46Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="35"
+                android:startY="40"
+                android:endX="72"
+                android:endY="68"
+                android:startColor="#8A72FF"
+                android:endColor="#00E4FF" />
+        </aapt:attr>
+    </path>
+    <!-- Middle tall acoustic bar -->
+    <path
+        android:pathData="M43,39C43,37.62 44.12,36.5 45.5,36.5C46.88,36.5 48,37.62 48,39V69C48,70.38 46.88,71.5 45.5,71.5C44.12,71.5 43,70.38 43,69V39Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="35"
+                android:startY="40"
+                android:endX="72"
+                android:endY="68"
+                android:startColor="#8A72FF"
+                android:endColor="#00E4FF" />
+        </aapt:attr>
+    </path>
+    <!-- Central rounded play triangle -->
+    <path
+        android:pathData="M51.5,42.5C51.5,40.3 53.9,38.9 55.8,40.0L72.8,51.5C74.6,52.6 74.6,55.4 72.8,56.5L55.8,68.0C53.9,69.1 51.5,67.7 51.5,65.5V42.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="35"
+                android:startY="40"
+                android:endX="75"
+                android:endY="68"
+                android:startColor="#8A72FF"
+                android:endColor="#00E4FF" />
+        </aapt:attr>
+    </path>
+</vector>
