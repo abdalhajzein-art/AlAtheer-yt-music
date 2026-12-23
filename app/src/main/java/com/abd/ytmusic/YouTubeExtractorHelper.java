@@ -68,7 +68,8 @@ public class YouTubeExtractorHelper {
                 NewPipe.init(DownloaderImpl.getInstance());
                 isInitialized = true;
                 Log.d(TAG, "NewPipeExtractor initialized successfully");
-            } catch (Exception e) {
+            } catch (Throwable e) {
+                // ⭐ ExceptionInInitializerError/NoClassDefFoundError على أندرويد قديم يجب ألا تُسقط التطبيق
                 Log.e(TAG, "Failed to initialize NewPipeExtractor", e);
             }
         }

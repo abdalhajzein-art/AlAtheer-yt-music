@@ -21,8 +21,8 @@ android {
         applicationId "com.abd.ytmusic"
         minSdk 21
         targetSdk 34
-        versionCode 16
-        versionName "1.16"
+        versionCode 17
+        versionName "1.17"
 
         // ⚡ تنظيف لغات المكتبات — تصغير حجم APK
         resConfigs "ar", "en"
@@ -69,10 +69,19 @@ android {
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
+
+        // ⭐ توافق الأجهزة القديمة (Android 5–10): NewPipeExtractor يستخدم
+        //    java.time وList.of وOptional وstreams، وهي غير موجودة قبل API 26/30.
+        //    تفعيل Core Library Desugaring يعيد كتابتها إلى j$.time/j$.util ويمنع
+        //    NoSuchMethodError/NoClassDefFoundError عند فتح التطبيق على الأجهزة القديمة.
+        coreLibraryDesugaringEnabled true
     }
 }
 
 dependencies {
+    // ⭐ توافق API 21+ (java.time / List.of / Optional / streams) — إلزامي مع coreLibraryDesugaringEnabled
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
+
     // 🎨 UI
     implementation 'androidx.appcompat:appcompat:1.6.1'
     implementation 'androidx.core:core:1.12.0'

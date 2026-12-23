@@ -65,6 +65,11 @@ jobs:
             exit 1
           fi
           ls -lh "$APK"
+          if ! jarsigner -verify "$APK" >/dev/null 2>&1; then
+            echo "::error::الـ APK موجود لكن توقيع JAR غير صالح — تعذّر تثبيته فوق النسخة الحالية"
+            exit 1
+          fi
+          echo "✅ APK signature verified (v1)"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4

@@ -92,7 +92,6 @@ public class UpdaterManager {
 
     /** يفحص التحديث عند فتح التطبيق (مضبوط داخلياً) وينزّله ثم يستأذن المستخدم للتثبيت. */
     public void onAppOpened(Activity activity) {
-        if ("abdalhajzein-art/AlAtheer-yt-music".equals(GITHUB_REPO)) return; // المستودع لم يُضبط بعد — لا فحص
         long now = System.currentTimeMillis();
         if (now < prefs.getLong("snooze_until", 0L)) return;      // المستخدم قال "لاحقاً"
         if (now - prefs.getLong("last_check", 0L) < CHECK_INTERVAL_MS) return;

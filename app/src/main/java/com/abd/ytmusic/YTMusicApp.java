@@ -15,7 +15,7 @@ public class YTMusicApp extends Application {
         try {
             DownloaderImpl.init(this, null);
             Log.d(TAG, "✅ DownloaderImpl initialized with context");
-        } catch (Exception e) {
+        } catch (Throwable e) {
             Log.e(TAG, "❌ Failed to initialize DownloaderImpl", e);
         }
 
@@ -23,7 +23,7 @@ public class YTMusicApp extends Application {
         try {
             YouTubeExtractorHelper.init();
             Log.d(TAG, "✅ NewPipeExtractor initialized at app start");
-        } catch (Exception e) {
+        } catch (Throwable e) {
             Log.e(TAG, "❌ Failed to initialize NewPipeExtractor", e);
         }
     }
